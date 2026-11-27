@@ -1,0 +1,157 @@
+
+/* P11 - Newspaper Style Layout */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f9f6ee;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Newspaper Header */
+
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 3px solid black;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin: 10px 0;
+}
+
+header p {
+    margin: 5px;
+}
+
+/* Navigation Bar */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 15px;
+    border-bottom: 2px solid black;
+}
+
+nav a {
+    color: #222222;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a52a2a;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+main > h2 {
+    text-align: center;
+    font-size: 32px;
+    border-bottom: 2px solid black;
+    padding-bottom: 15px;
+}
+
+/* Three-Column CSS Grid */
+
+.newspaper-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Newspaper Articles */
+
+article {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 20px;
+}
+
+article h2 {
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+}
+
+article h3 {
+    font-size: 22px;
+}
+
+article p {
+    text-align: justify;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    border-top: 3px solid black;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* P11 - Responsive Newspaper Layout */
+
+/* Tablet View */
+
+@media (max-width: 900px) {
+    .newspaper-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+}
+
+/* Mobile View */
+
+@media (max-width: 600px) {
+    .newspaper-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    main > h2 {
+        font-size: 24px;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    article p {
+        text-align: left;
+    }
+}
